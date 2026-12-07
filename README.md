@@ -14,7 +14,7 @@
 
 | ファイル | 内容 |
 |---|---|
-| [checklist.md](checklist.md) | コピペ用のチェックリスト（採択 → 発表準備 → 出発1週間前 → 会期中 → 帰国後） |
+| [checklist.md](checklist.md) | コピペ用のチェックリスト（投稿後〜採択通知 → 採択 → 発表準備 → 出発1週間前 → 会期中 → 帰国後） |
 | [countries/travel-auth.md](countries/travel-auth.md) | 電子渡航認証（ESTA、ETAなど）が必要な国のまとめ |
 | [skill/SKILL.md](skill/SKILL.md) | Claude用のスキル。採択メールを渡すと、締め切りの整理とその学会専用のチェックリスト作りを手伝ってくれます |
 
